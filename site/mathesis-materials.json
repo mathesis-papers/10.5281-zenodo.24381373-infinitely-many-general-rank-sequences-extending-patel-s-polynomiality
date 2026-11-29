@@ -1,11 +1,11 @@
 {
-  "schema": "mathesis.materials.v1",
-  "work": "rowland-sistos-barron-2025-rank-sequences",
-  "version": 2,
-  "repository_url": "https://github.com/mathesis-papers/rowland-sistos-barron-2025-rank-sequences",
-  "site_url": "https://papers.trureturing.org/rowland-sistos-barron-2025-rank-sequences/",
   "doi": "10.5281/zenodo.24381374",
   "reading": {},
+  "repository_url": "https://github.com/mathesis-papers/rowland-sistos-barron-2025-rank-sequences",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/rowland-sistos-barron-2025-rank-sequences/",
   "slides": [],
-  "visualizations": []
+  "version": 2,
+  "visualizations": [],
+  "work": "rowland-sistos-barron-2025-rank-sequences"
 }
